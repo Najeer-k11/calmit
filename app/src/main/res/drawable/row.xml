@@ -1,0 +1,4 @@
+<selector xmlns:android="http://schemas.android.com/apk/res/android" android:exitFadeDuration="180">
+    <item android:state_pressed="true"><color android:color="#14FFFFFF" /></item>
+    <item><color android:color="@android:color/transparent" /></item>
+</selector>

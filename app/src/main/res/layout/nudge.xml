@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center">
+
+    <TextView
+        android:id="@+id/minus"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:contentDescription="@string/earlier"
+        android:gravity="center"
+        android:text="−"
+        android:textColor="@color/text"
+        android:textSize="24sp"
+        tools:ignore="HardcodedText" />
+
+    <TextView
+        android:id="@+id/value"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:minWidth="58dp"
+        android:textColor="@color/text"
+        android:textSize="14sp"
+        tools:text="Start\n0:12.4" />
+
+    <TextView
+        android:id="@+id/plus"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:contentDescription="@string/later"
+        android:gravity="center"
+        android:text="+"
+        android:textColor="@color/text"
+        android:textSize="24sp"
+        tools:ignore="HardcodedText" />
+</LinearLayout>
