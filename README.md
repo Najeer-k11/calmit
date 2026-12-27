@@ -72,3 +72,7 @@ Kotlin and XML views, with [Media3](https://developer.android.com/media/media3) 
 Version 0.1, an early build. It has been tested on an Android 16 emulator. Testing on OriginOS 7 phones and older Android versions is still to do.
 
 Calmit is an independent project and is not affiliated with vivo or iQOO.
+
+## License
+
+[MIT](LICENSE)
