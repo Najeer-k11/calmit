@@ -13,6 +13,12 @@ A music player, audio visualiser and ringtone maker for Android, with a glass in
 > [!IMPORTANT]
 > **The real glass effect works only on vivo and iQOO phones with OriginOS 7.** It is drawn by the phone's own system, and other phones do not have it. Everywhere else, Calmit uses a frosted blur or a translucent panel instead. All other features work the same. The screenshots above show the frosted blur.
 
+## Download
+
+**[Download Calmit 0.1 (APK, 2 MB)](https://github.com/Najeer-k11/calmit/releases/download/v0.1/Calmit-0.1.apk)** for Android 10 and newer.
+
+Open the file on your phone and allow installing from unknown sources if asked. This is a test build signed with a temporary key, so you will need to uninstall it before moving to a later version.
+
 ## Features
 
 - **Player:** plays the music on your phone, with background playback, search and album covers.
